@@ -1,0 +1,9 @@
+INSTRUCTIONS FOR RESOLVING DISAGREEMENTS: open icon-set repositories (codebook v0.2)
+
+Participants: coder A, coder B, reviewer; moderator and note-taker: the dataset author. Study for the master thesis "Design system as a software artifact" (Privredna akademija Brcko).
+
+1. PURPOSE. For the 26 items where coders A and B differed, the three of you agree on a final value, with a written rationale. The agreement statistics were computed before this step and do not change.
+2. MATERIALS. 2_kodbuk.txt (codebook, in Serbian), korpus/ (text snapshots), Zapisnik_neslaganja_ikone.xlsx (sheet "Zapisnik": each person's value and evidence; AI coder values are deliberately not shown).
+3. PROCEDURE (for each row, in order). (a) Open the snapshot and re-read the item definition and rules. (b) Each person briefly explains their value from the snapshot evidence; no memory of the repository, no web search, no AI tools. (c) Agree the final value according to the CODEBOOK; do not simply take the majority or the reviewer's value. (d) Final evidence: ONE literal quotation from the snapshot, at most 25 words, or "nema" (none). (e) Truncated-list rule (codebook section 3, point 3): "ne" only if no trace and the list is not truncated; truncated list without a trace is "nejasno". (f) If the outcome depends on how the codebook is read (e.g. I10 in monorepos, the value "PD" for I2), mark "da" in the column about interpretation; the codebook is not changed. (g) No agreement: record "bez dogovora"; the author does not overwrite anyone's value.
+4. FORMAT. A call (about 45 minutes) or in writing; record date, mode, duration and participants in sheet "Opste".
+5. CONFIDENTIALITY. Snapshots are public; ratings stay confidential until the thesis is published. Names are used in the thesis with your approval.

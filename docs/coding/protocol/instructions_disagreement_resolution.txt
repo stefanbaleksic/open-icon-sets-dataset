@@ -1,0 +1,30 @@
+UPUTSTVO ZA REŠAVANJE NEOSLAGANJA: skupovi otvorenih ikona (kodbuk verzija 0.2)
+
+Učesnici: koder A, koder B, recenzent. Moderator i zapisničar: autor skupa podataka. Ovo je istraživanje za master rad „Dizajn sistem kao softverski artefakt“ (Privredna akademija Brčko).
+
+1. ČEMU SLUŽI
+Dva kodera i recenzentkinja nezavisno su ocenili 55 repozitorijuma, a recenzentkinja i 50 izabranih stavki. U 26 stavki se koderi A i B razlikuju. Ovde se za svaku od tih 26 stavki zajedno dogovara konačna vrednost, uz zapisnik sa obrazloženjem. Time se ne menja ranije izmerena kapa (ona se računa pre rešavanja).
+
+2. ŠTA DOBIJAŠ
+- 1_uputstvo_razgovor.txt (ovaj fajl); 2_kodbuk.txt (definicije I1 do I10, pravila 0.2); korpus/ (tekstualni snimci jedinica iz zapisnika).
+- Zapisnik_neslaganja_ikone.xlsx, list „Zapisnik“: 26 redova. Za svaki red vidiš vrednost i dokaz kodera A, kodera B i recenzentkinje. Ocene AI kodera nisu u zapisniku namerno: slaganje AI kodera ne znači tačnost.
+- Isti fajl, list „Pitanja_recenzentkinje“: tri pitanja o kodbuku (ostaju za autora).
+
+3. KAKO SE RADI (za svaki red, redom)
+a) Svako otvori snimak jedinice i ponovo pročita definiciju stavke u kodbuku (odeljak 2 i pravila u odeljku 3).
+b) Svako kratko obrazloži svoju vrednost na osnovu dokaza iz snimka. Ne poziva se na sećanje o repozitorijumu, ne pretražuje se internet, ne koriste se AI alati.
+c) Dogovara se konačna vrednost PO KODBUKU, a ne po tome šta bi ko voleo da kodbuk kaže. Vrednost se ne preuzima automatski od većine niti od recenzentkinje.
+d) Konačni dokaz je jedan doslovan navod iz snimka, najviše 25 reči; ako dokaza nema, upisuje se: nema
+e) Pravilo o skraćenom spisku (kodbuk, odeljak 3, tačka 3): „ne“ samo kad traga nema i spisak nije skraćen; skraćen spisak bez traga je „nejasno“.
+f) Ako ishod zavisi od tumačenja kodbuka (na primer I10 kod monorepo fajlova ili vrednost „PD“ za I2), u koloni „zavisi_od_tumacenja_kodbuka“ upiši „da“. Kodbuk se ne menja; takve stavke se u radu prijavljuju kao ograničenje.
+g) Ako se ne postigne dogovor, upiši konačnu vrednost „bez dogovora“; autor je ne prepisuje ni jednoj strani.
+h) U koloni „ishod“ izaberi: dogovor sva tri, dogovor dvoje (treće se slaže pisano) ili bez dogovora.
+
+4. NAČIN
+- Razgovor uživo ili preko poziva (oko 45 minuta za 26 redova), ili pisano: autor šalje zapisnik, svako upisuje komentar u kolonu „obrazlozenje“ sa inicijalom, a autor sabira. U oba slučaja se u listu „Opste“ beleže datum, način, trajanje i učesnici.
+- Autor popunjava kolone „konacna_vrednost“ do „zavisi_od_tumacenja_kodbuka“ prema dogovoru, a svi učesnici dobijaju popunjen zapisnik na potvrdu.
+
+5. POVERLJIVOST
+- Snimci su javni repozitorijumi, ali ocene ostaju poverljive do objave rada. Imena učesnika navode se u radu uz njihovo odobrenje.
+
+Hvala.

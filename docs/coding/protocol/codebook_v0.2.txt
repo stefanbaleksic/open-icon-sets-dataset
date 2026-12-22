@@ -1,0 +1,39 @@
+# Codebook: skupovi otvorenih ikona u izvornom kodu (verzija v0.2)
+
+Status: verzija 0.2, protokol zaključan pre prvog merenja (12.12.2026.).
+
+## 1. Cilj i jedinica analize
+
+- **Cilj:** utvrditi koje se prakse održavanja i distribucije (licenca, uputstvo, beleške o izdanjima, doprinosi, izvorni formati, automatizacija) javno vide u repozitorijumima skupova otvorenih ikona, i proveriti slaže li se ocena nezavisnog kodera sa merenjem skriptom.
+- **Jedinica analize:** javni GitHub repozitorijum skupa ikona, u stanju fiksiranog snimka (commit iz skupa podataka Open Icon Sets, naveden u zaglavlju jedinice).
+- **Uzorak:** 55 repozitorijuma, stratifikovani slučajni izbor iz skupa Open Icon Sets (kandidati: skupovi sa ispravnim GitHub repozitorijumom i zabeleženim commit-om), seme 20261212, slojevi: skupovi iz Iconify i skupovi pronađeni preko npm-a. Pravilo izuzimanja zadato unapred: snimak sa manje od 10 fajlova ne ulazi u uzorak i zamenjuje se sledećim iz istog sloja. Izuzeti su u fajlu izuzeti.json.
+- **Tekst jedinice:** tekstualni snimak: zaglavlje (adresa, commit, datum), spisak putanja (tekstualni fajlovi pojedinačno do 25 po direktorijumu; SVG, fontovi, slike i dizajn fajlovi samo kao broj po vrsti) i ključni fajlovi (package.json, licenca, README, radni tokovi).
+
+## 2. Stavke (nivo I, jedan red po repozitorijumu)
+
+- **I1. Fajl licence u repozitorijumu:** da = u snimku postoji fajl LICENSE, LICENCE ili COPYING (ili jednakovredan); ne = nema ga.
+- **I2. Licenca se prepoznaje iz teksta:** da = tekst fajla licence ili polje license u package.json jasno imenuje licencu (na primer MIT, Apache-2.0, CC BY 4.0, ISC); ne = licenca nije imenovana ili je tekst nepotpun; nejasno = fajl licence nije priložen u snimku, a spisak ga navodi.
+- **I3. README sa uputstvom za upotrebu:** da = priloženi tekst README fajla sadrži uputstvo za instalaciju ili upotrebu skupa ikona (komanda za instalaciju paketa, primer uvoza ili primer ugrađivanja ikona); ne = README ne postoji ili njegov priloženi tekst nema takvo uputstvo; nejasno = README je naveden u spisku, ali njegov tekst nije priložen ili je skraćen. Komande za razvoj, izgradnju ili migraciju samog repozitorijuma (na primer npm ci, npm start, build) nisu uputstvo za upotrebu. Računa se README koji pripada samom skupu ikona (korenski ili README paketa ikona); README nepovezanog pomoćnog paketa u istom repozitorijumu ne računa se.
+- **I4. Changelog ili beleške o izdanjima:** da = postoji fajl CHANGELOG, HISTORY, RELEASES ili jednakovredan; ne = nema ga.
+- **I5. Uputstvo za doprinos:** da = postoji fajl CONTRIBUTING (u korenu ili .github); ne = nema ga.
+- **I6. SVG izvorni fajlovi ikona:** da = spisak putanja navodi bar jedan SVG fajl (broj po vrsti „svg N“, N veće od 0); ne = nema SVG fajlova u snimku.
+- **I7. Fontovi ikona:** da = spisak navodi fajlove fontova (woff, woff2, ttf, otf, eot) u repozitorijumu; ne = nema ih.
+- **I8. Izvorni dizajn fajlovi:** da = spisak navodi fajlove alata za dizajn (fig, sketch, ai, psd) u repozitorijumu; ne = nema ih.
+- **I9. Automatizovani radni tok (CI):** da = postoji bar jedan fajl u .github/workflows ili drugi CI konfiguracioni fajl (na primer .travis.yml, .circleci); ne = nema ih.
+- **I10. Tipovi ili mapa izvoza u npm paketu:** da = priloženi package.json sadrži polje types, typings ili exports; ne = priloženi package.json ih nema; nejasno = package.json nije priložen u snimku.
+
+**Napomena o stavci I2:** u pilotu svi skupovi imaju imenovanu licencu, pa se slaganje ne može izraziti kapom; stavka ostaje u glavnom uzorku.
+
+**Dozvoljene vrednosti:** "da", "ne", "nejasno". Za svaku stavku se upisuje doslovan dokaz.
+
+## 3. Pravila kodiranja
+
+1. Kodira se samo na osnovu priloženog snimka, bez znanja iz sećanja i bez pretrage interneta.
+2. Dokaz je jedan neprekidan doslovan navod iz snimka (putanja, red iz fajla ili red o broju fajlova po vrsti), najviše 25 reči. Ne spajaju se dva navoda, ne upisuju se novi redovi, objašnjenja ni parafraze; ako postoje dva traga, navodi se jači. Ako dokaza nema, upisuje se "nema".
+3. "ne" se daje samo kada traga nema u snimku i spisak nije označen kao skraćen ("SPISAK JE SKRAĆEN" u zaglavlju); ako je spisak skraćen, a trag bi mogao biti u izostavljenom delu, daje se "nejasno". Linija „(+N dodatnih tekstualnih fajlova)“ znači da su neki fajlovi izostavljeni.
+4. Zaglavlje jedinice nije dokaz.
+5. Vrednost „nejasno“ se rešava posle prve runde; njen broj se navodi posebno i ne ulazi u računanje slaganja.
+
+## 4. Veza sa merenjem skriptom
+
+Skup Open Icon Sets sadrži za iste repozitorijume vrednosti dobijene skriptom (repo_has_changelog, repo_has_contributing, repo_has_ci, repo_svg_files, repo_has_icon_font, repo_has_design_files, repo_has_readme, npm_has_types, npm_has_exports_map, license_type). Koder ih ne vidi. Posle kodiranja se po stavci računa slaganje kodera sa skriptom, kao dopuna slaganju među koderima.
