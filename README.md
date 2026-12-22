@@ -8,6 +8,7 @@ Collected and checked with AI assistance under the author's direction. Not indep
 
 | File | Content |
 |---|---|
+| `docs/coding/` | Coding documentation: codebook, instructions for human and AI coders, empty forms, disagreement record and agreement tables (see `docs/coding/README.md`). |
 | `data/icon_sets_v3.csv` | 571 rows, 124 columns. The dataset. |
 | `data/data_dictionary.csv` | Every column: type (text or number) and meaning. |
 | `data/removed_repackaged_copies.csv` | 5 sets removed from the main table as re-packaged copies, with the reason and the original row number. |
