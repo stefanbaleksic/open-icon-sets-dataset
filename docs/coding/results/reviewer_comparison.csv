@@ -1,0 +1,51 @@
+red_id,unit_id_x,stavka_x,REC,dokaz,napomena,tip,H_A,H_B,ChatGPT,Qwen
+P01,I-SchwarzIT__onyx,I2,da,"""license"": ""Apache-2.0"",",,kontrola,da,da,da,da
+P02,I-waysidemapping__pinhead,I3,da,1. Copy `pinhead.ttf` and `pinhead.css` to your website's directory.,,kontrola,da,da,da,da
+P03,I-bytedance__IconPark,I10,da,"""typings"": ""lib/index.d.ts"",",Korenski (privatan) package.json nema polje; typings je u packages/react/package.json.,sporno,ne,da,da,da
+P04,I-rossmoody__cryptocons,I9,ne,nema,Izostavljeni (+495) fajlovi su u src/components/; .github nema workflows.,kontrola,ne,ne,ne,ne
+P05,I-webalys-hq__streamline-vectors,I5,nejasno,nema,Spisak je u zaglavlju označen kao skraćen.,sporno,nejasno,ne,nejasno,ne
+P06,I-openvi-foundation__openicons,I10,da,"""types"": ""./index.d.ts"",",Korenski package.json nema types/exports; polje je u packages/vue/package.json.,sporno,ne,da,da,da
+P07,I-ocean-ds__ocean-icons,I10,da,"""types"": ""dist/index.d.ts"",",Korenski (privatan) package.json nema polje; types je u packages/ocean-icons-react/package.json.,sporno,ne,da,da,da
+P08,I-uxlucas__merki,I9,da,.github/workflows/ci.yml,,kontrola,da,da,da,da
+P09,I-webalys-hq__streamline-vectors,I9,nejasno,nema,Spisak je u zaglavlju označen kao skraćen.,sporno,nejasno,ne,nejasno,ne
+P10,I-ecomfe__dls-icons,I10,da,"""types"": ""dist/index.d.ts"",",Korenski (privatan) package.json nema polje; types je u paketima dls-icons-data i dls-icons-react.,sporno,ne,da,da,da
+P11,I-cyberalien__line-md,I6,da,svg-frames-120fps/account-add/ [binarni i slikovni fajlovi po vrsti: .svg 133],,kontrola,da,da,da,da
+P12,I-waysidemapping__pinhead,I4,da,CHANGELOG.md,,kontrola,da,da,da,da
+P13,I-0xa3k5__web3icons,I5,da,CONTRIBUTING.md,,kontrola,da,da,da,da
+P14,I-uiuxassets__uiuxicons,I10,da,"""types"": ""./dist/index.d.ts"",",Korenski (privatan) package.json nema polje; types je u packages/react/package.json.,sporno,ne,da,da,da
+P15,I-waysidemapping__pinhead,I2,da,"""license"": ""CC0-1.0"",",,kontrola,da,da,da,da
+P16,I-Liquid-JS__nxt-components,I3,nejasno,packages/flags/README.md,"Korenski README ima samo razvojnu komandu (yarn install); color-picker README je nepovezanog paketa, a packages/flags/README.md je naveden, ali nije priložen.",sporno,nejasno,ne,nejasno,ne
+P17,I-cjpatoilo__linearicons,I8,da,(koren)/ [binarni i slikovni fajlovi po vrsti: .psd 1],,kontrola,da,da,da,da
+P18,I-bytedance__IconPark,I4,da,CHANGELOG.en-US.md,,sporno,ne,da,da,da
+P19,I-Workday__canvas-icons,I10,da,"""types"": ""dist/es6/index.d.ts"",",Korenski (privatan) package.json nema polje; types je u packages/canvas-expressive-icons-web/package.json.,sporno,ne,da,da,da
+P20,I-cyberalien__line-md,I5,nejasno,nema,Spisak je u zaglavlju označen kao skraćen.,sporno,nejasno,ne,nejasno,ne
+P21,I-3lvia__designsystem,I10,da,"""types"": ""icons.d.ts"",",Korenski (privatan) package.json nema polje; types je u packages/elvis-assets-icons/package.json.,sporno,ne,da,da,da
+P22,I-game-icons__icons,I8,ne,nema,,kontrola,ne,ne,ne,ne
+P23,I-hjnilsson__country-flags,I2,ne,"""license"": ""PD"",","Vrednost ""PD"" nije jasno imenovana licenca.",sporno,da,ne,ne,da
+P24,I-rossmoody__cryptocons,I8,ne,nema,Izostavljeni (+495) fajlovi su u src/components/.,kontrola,ne,ne,ne,ne
+P25,I-JetBrains__logos,I2,ne,"(collectively ""JetBrains logos"") are not part of the Apache 2.0 license, and","Priloženi tekst su prilagođeni uslovi; Apache 2.0 se izričito isključuje za logotipe, a polje license samo upućuje na LICENSE.txt.",sporno,da,ne,ne,ne
+P26,I-yammadev__flag-icons,I8,ne,nema,,kontrola,ne,ne,ne,ne
+P27,I-atomiclabs__cryptocurrency-icons,I6,da,originals/ [binarni i slikovni fajlovi po vrsti: .svg 131],,kontrola,da,da,da,da
+P28,I-Kajabi__pine-icons,I9,da,.github/workflows/build.yml,,kontrola,da,da,da,da
+P29,I-Fantomiald__sketchyicons,I6,ne,nema,Izostavljeni (+1731) fajlovi u packages/data/icons/ su tekstualni (json); SVG se navodi kao broj po vrsti i nigde ga nema.,kontrola,ne,ne,ne,ne
+P30,I-webalys-hq__streamline-vectors,I3,nejasno,core/README.md,"Priloženi korenski i block/README nemaju instalaciju/uvoz/ugrađivanje; više README-ja setova je navedeno, ali nije priloženo, a spisak je skraćen.",sporno,nejasno,ne,nejasno,ne
+P31,I-uxlucas__merki,I2,da,MIT License,,kontrola,da,da,da,da
+P32,I-ibrarli__apen-icons,I7,ne,nema,,kontrola,ne,ne,ne,ne
+P33,I-davidumoru__nubo-icons,I10,da,"""types"": ""./dist/cjs/line/index.d.ts"",",Korenski monorepo package.json nema polje; types je u packages/react/package.json.,sporno,ne,da,da,da
+P34,I-SchwarzIT__onyx,I3,nejasno,nema,Korenski README samo upućuje na dokumentaciju; spisak je u zaglavlju skraćen (paketi nisu vidljivi).,sporno,nejasno,ne,nejasno,ne
+P35,I-utilitywarehouse__hearth,I5,nejasno,packages/cli/CONTRIBUTING.md,"Jedini trag je u packages/cli/, ne u korenu ili .github; spisak je u zaglavlju skraćen.",sporno,nejasno,ne,nejasno,da
+P36,I-32pixelsCo__zest-icons,I1,da,LICENSE.md,,kontrola,da,da,da,da
+P37,I-atomiclabs__cryptocurrency-icons,I5,ne,nema,,kontrola,ne,ne,ne,ne
+P38,I-elgatosf__icons,I7,da,"font/ [binarni i slikovni fajlovi po vrsti: .ttf 1, .woff 1, .woff2 1]",,kontrola,da,da,da,da
+P39,I-3lvia__designsystem,I5,nejasno,nema,Spisak je u zaglavlju označen kao skraćen.,sporno,nejasno,ne,nejasno,ne
+P40,I-Workday__canvas-icons,I3,nejasno,packages/canvas-icons/README.md,"Korenski README nema uputstvo; packages/canvas-icons/README.md je naveden, ali nije priložen.",sporno,nejasno,ne,nejasno,ne
+P41,I-Klarr-Agency__Circum-Icons,I10,da,"""types"": ""index.d.ts"",",Korenski monorepo package.json nema polje; types je u packages/circum-icons-react/package.json.,sporno,ne,da,da,da
+P42,I-Klarr-Agency__Circum-Icons,I2,da,Mozilla Public License Version 2.0,,kontrola,da,da,da,da
+P43,I-nrkno__core-icons,I3,ne,nema,"Samo razvojne (npm ci, npm start) i migracione (codemod) komande, bez instalacije/uvoza/ugrađivanja ikona.",sporno,ne,nejasno,nejasno,ne
+P44,I-Iconmind__iconmind,I10,da,"""exports"": {",Korenski (privatan) package.json nema polje; exports je u packages/astro/package.json.,sporno,ne,da,da,da
+P45,I-elgatosf__icons,I10,da,"""exports"": {",,kontrola,da,da,da,da
+P46,I-webalys-hq__streamline-vectors,I2,nejasno,nema,"Nema priloženog fajla licence ni package.json-a; CC BY 4.0 se pominje u README-ju, što nije izvor za I2; spisak je skraćen.",sporno,da,nejasno,nejasno,da
+P47,I-cyberalien__line-md,I9,nejasno,nema,U vidljivom delu .github ima samo FUNDING.yml; spisak je u zaglavlju označen kao skraćen.,sporno,nejasno,ne,nejasno,ne
+P48,I-carbon-design-system__carbon-icons,I4,ne,nema,"Postoje docs/migration-guides, ali nema fajla CHANGELOG/HISTORY/RELEASES.",kontrola,ne,ne,ne,ne
+P49,I-Fantomiald__sketchyicons,I2,da,MIT License,,kontrola,da,da,da,da
+P50,I-React95__React95,I10,da,"""exports"": {","Korenski (privatan, name=root) package.json nema polje; exports je u packages/core/package.json.",sporno,ne,da,da,da
